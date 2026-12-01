@@ -1,64 +1,143 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fan Zone</title>
-  <style type="text/css">
-    body {
-      font-family: Verdana, sans-serif;
-      background-color: #e8eef2;
-      color: #000000;
-    }
-    h1, h2 {
-      color: #003366;
-    }
-    #header {
-      background-color: #003366;
-      color: #ffffff;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div id="header">
+
+  <header>
     <h1>Fan Zone</h1>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="devils.html">Devils</a></li>
-      <li><a href="fanzone.html">Fan Zone</a></li>
-    </ul>
-  </div>
 
-  <h2>Fan Form</h2>
-  <form action="fanzone.html" method="get">
-    <fieldset>
-      <legend>Your Info</legend>
-      <label>Name: <input type="text" name="fanname" size="15" maxlength="30" /></label>
-      <br />
-      <label>Email: <input type="email" name="fanemail" /></label>
-    </fieldset>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="devils.html">Devils</a></li>
+        <li><a href="fanzone.html">Fan Zone</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <p>Favorite player:<br />
-      <input id="hischier" type="radio" name="player" value="hischier" checked="checked" />
-      <label for="hischier">Nico Hischier</label>
-      <input id="hughes" type="radio" name="player" value="hughes" />
-      <label for="hughes">Jack Hughes</label>
-    </p>
+  <main>
+    <section>
+      <h2>Fan Form</h2>
 
-    <p>Favorite part:<br />
-      <input type="checkbox" name="part" value="goals" checked="checked" /> Goals
-      <input type="checkbox" name="part" value="saves" /> Saves
-    </p>
+      <form action="fanzone.html" method="get">
 
-    <select name="team">
-      <option value="devils" selected="selected">New Jersey Devils</option>
-      <option value="other">Other Team</option>
-    </select>
+        <fieldset>
+          <legend>Your Info</legend>
 
-    <p>Comments:</p>
-    <textarea name="comments" cols="20" rows="4">Enter comments...</textarea>
-    <br />
-    <input type="submit" value="Submit" />
-  </form>
+          <label for="fanname">Name:</label>
+          <input type="text" id="fanname" name="fanname"
+                 size="15" maxlength="30">
 
-  <p><a href="mailto:fan@example.org">Email Me</a></p>
+          <br>
+
+          <label for="fanemail">Email:</label>
+          <input type="email" id="fanemail" name="fanemail">
+        </fieldset>
+
+        <h3>Favorite Devils Player:</h3>
+
+        <p>
+          <input type="radio" id="hischier" name="player"
+                 value="Nico Hischier" checked>
+          <label for="hischier">Nico Hischier</label>
+        </p>
+
+        <p>
+          <input type="radio" id="hughes" name="player"
+                 value="Jack Hughes">
+          <label for="hughes">Jack Hughes</label>
+        </p>
+
+        <p>
+          <input type="radio" id="bratt" name="player"
+                 value="Jesper Bratt">
+          <label for="bratt">Jesper Bratt</label>
+        </p>
+
+        <p>
+          <input type="radio" id="meier" name="player"
+                 value="Timo Meier">
+          <label for="meier">Timo Meier</label>
+        </p>
+
+        <p>
+          <input type="radio" id="hamilton" name="player"
+                 value="Dougie Hamilton">
+          <label for="hamilton">Dougie Hamilton</label>
+        </p>
+
+        <p>
+          <input type="radio" id="luke" name="player"
+                 value="Luke Hughes">
+          <label for="luke">Luke Hughes</label>
+        </p>
+
+        <p>
+          <input type="radio" id="palat" name="player"
+                 value="Ondrej Palat">
+          <label for="palat">Ondrej Palat</label>
+        </p>
+
+        <p>
+          <input type="radio" id="noesen" name="player"
+                 value="Stefan Noesen">
+          <label for="noesen">Stefan Noesen</label>
+        </p>
+
+        <h3>Favorite Part of Hockey:</h3>
+
+        <p>
+          <input type="checkbox" id="goals"
+                 name="part" value="goals" checked>
+          <label for="goals">Goals</label>
+
+          <input type="checkbox" id="saves"
+                 name="part" value="saves">
+          <label for="saves">Saves</label>
+
+          <input type="checkbox" id="hits"
+                 name="part" value="hits">
+          <label for="hits">Big Hits</label>
+
+        </p>
+
+        <h3>Favorite Team:</h3>
+
+        <select name="team">
+          <option value="devils" selected>
+            New Jersey Devils
+          </option>
+
+          <option value="other">
+            Other Team
+          </option>
+        </select>
+
+        <h3>Comments:</h3>
+
+        <textarea name="comments" cols="30" rows="5">Enter comments...</textarea>
+
+        <br>
+
+        <input type="submit" value="Submit">
+
+      </form>
+    </section>
+
+    <p><a href="mailto:fan@example.org">Email Me</a></p>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026</p>
+  </footer>
+
 </body>
 </html>
