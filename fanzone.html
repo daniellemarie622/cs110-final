@@ -4,140 +4,347 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fan Zone</title>
-  <link rel="stylesheet" href="style.css">
+  <title>New Jersey Devils Fan Zone</title>
+
+  <style>
+    body {
+      font-family: Arial, Verdana, sans-serif;
+      background-color: #eeeeee;
+      color: #222222;
+      margin: 0;
+    }
+
+    header {
+      background-color: #111111;
+      color: white;
+      padding: 25px;
+      border-bottom: 6px solid #ce1126;
+      text-align: center;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 36px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background-color: white;
+      padding: 22px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #cccccc;
+    }
+
+    h2 {
+      color: #ce1126;
+      border-bottom: 3px solid #ce1126;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      color: #990d1c;
+      margin-top: 25px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th {
+      background-color: #ce1126;
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    td {
+      padding: 11px;
+      border-bottom: 1px solid #dddddd;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f3f3f3;
+    }
+
+    tr:hover {
+      background-color: #ffe5e8;
+    }
+
+    input, select, textarea {
+      padding: 9px;
+      margin: 8px 0;
+      border: 1px solid #aaaaaa;
+      border-radius: 4px;
+      max-width: 100%;
+    }
+
+    fieldset {
+      border: 2px solid #ce1126;
+      padding: 18px;
+      border-radius: 6px;
+    }
+
+    legend {
+      color: #ce1126;
+      font-weight: bold;
+    }
+
+    input[type="submit"] {
+      background-color: #ce1126;
+      color: white;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #990d1c;
+    }
+
+    footer {
+      background-color: #111111;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      table {
+        font-size: 13px;
+      }
+
+      th, td {
+        padding: 7px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Fan Zone</h1>
+<header>
+  <h1>New Jersey Devils Fan Zone</h1>
 
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="devils.html">Devils</a></li>
-        <li><a href="fanzone.html">Fan Zone</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="devils.html">Devils</a></li>
+      <li><a href="fanzone.html">Fan Zone</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <main>
-    <section>
-      <h2>Fan Form</h2>
+<main>
 
-      <form action="fanzone.html" method="get">
+  <section>
+    <h2>Welcome to the Fan Zone!</h2>
 
-        <fieldset>
-          <legend>Your Info</legend>
+    <p>
+      Welcome to the New Jersey Devils Fan Zone!
+      Check out the team roster, find your favorite player,
+      and share what you love most about hockey.
+    </p>
+  </section>
 
-          <label for="fanname">Name:</label>
-          <input type="text" id="fanname" name="fanname"
-                 size="15" maxlength="30">
+  <section>
+    <h2>2026-27 New Jersey Devils Roster</h2>
 
-          <br>
+    <p>
+      Here is the Devils roster, separated by forwards,
+      defensemen, and goaltenders.
+    </p>
 
-          <label for="fanemail">Email:</label>
-          <input type="email" id="fanemail" name="fanemail">
-        </fieldset>
+    <h3>Forwards</h3>
 
-        <h3>Favorite Devils Player:</h3>
+    <table>
+      <tr>
+        <th>Number</th>
+        <th>Player</th>
+        <th>Position</th>
+      </tr>
 
-        <p>
-          <input type="radio" id="hischier" name="player"
-                 value="Nico Hischier" checked>
-          <label for="hischier">Nico Hischier</label>
-        </p>
+      <tr><td>11</td><td>Stefan Noesen</td><td>Right Wing</td></tr>
+      <tr><td>12</td><td>Cody Glass</td><td>Center</td></tr>
+      <tr><td>13</td><td>Nico Hischier</td><td>Center</td></tr>
+      <tr><td>16</td><td>Connor Brown</td><td>Right Wing</td></tr>
+      <tr><td>17</td><td>Evan Rodrigues</td><td>Center</td></tr>
+      <tr><td>28</td><td>Timo Meier</td><td>Right Wing</td></tr>
+      <tr><td>29</td><td>Lenni Hameenaho</td><td>Right Wing</td></tr>
+      <tr><td>39</td><td>Anthony Mantha</td><td>Right Wing</td></tr>
+      <tr><td>63</td><td>Jesper Bratt</td><td>Left Wing</td></tr>
+      <tr><td>70</td><td>Jesper Boqvist</td><td>Center</td></tr>
+      <tr><td>77</td><td>Luke Evangelista</td><td>Right Wing</td></tr>
+      <tr><td>81</td><td>Arseny Gritsyuk</td><td>Right Wing</td></tr>
+      <tr><td>86</td><td>Jack Hughes</td><td>Center</td></tr>
+      <tr><td>93</td><td>Amadeus Lombardi</td><td>Center</td></tr>
+      <tr><td>—</td><td>Dawson Mercer</td><td>Center</td></tr>
+    </table>
 
-        <p>
-          <input type="radio" id="hughes" name="player"
-                 value="Jack Hughes">
-          <label for="hughes">Jack Hughes</label>
-        </p>
+    <h3>Defensemen</h3>
 
-        <p>
-          <input type="radio" id="bratt" name="player"
-                 value="Jesper Bratt">
-          <label for="bratt">Jesper Bratt</label>
-        </p>
+    <table>
+      <tr>
+        <th>Number</th>
+        <th>Player</th>
+        <th>Position</th>
+      </tr>
 
-        <p>
-          <input type="radio" id="meier" name="player"
-                 value="Timo Meier">
-          <label for="meier">Timo Meier</label>
-        </p>
+      <tr><td>5</td><td>Brenden Dillon</td><td>Defense</td></tr>
+      <tr><td>7</td><td>Dougie Hamilton</td><td>Defense</td></tr>
+      <tr><td>8</td><td>Johnathan Kovacevic</td><td>Defense</td></tr>
+      <tr><td>22</td><td>Brett Pesce</td><td>Defense</td></tr>
+      <tr><td>43</td><td>Luke Hughes</td><td>Defense</td></tr>
+      <tr><td>47</td><td>Declan Chisholm</td><td>Defense</td></tr>
+      <tr><td>52</td><td>Anton Silaev</td><td>Defense</td></tr>
+      <tr><td>71</td><td>Jonas Siegenthaler</td><td>Defense</td></tr>
+      <tr><td>—</td><td>Vladislav Kolyachonok</td><td>Defense</td></tr>
+    </table>
 
-        <p>
-          <input type="radio" id="hamilton" name="player"
-                 value="Dougie Hamilton">
-          <label for="hamilton">Dougie Hamilton</label>
-        </p>
+    <h3>Goaltenders</h3>
 
-        <p>
-          <input type="radio" id="luke" name="player"
-                 value="Luke Hughes">
-          <label for="luke">Luke Hughes</label>
-        </p>
+    <table>
+      <tr>
+        <th>Number</th>
+        <th>Player</th>
+        <th>Position</th>
+      </tr>
 
-        <p>
-          <input type="radio" id="palat" name="player"
-                 value="Ondrej Palat">
-          <label for="palat">Ondrej Palat</label>
-        </p>
+      <tr><td>34</td><td>Jake Allen</td><td>Goaltender</td></tr>
+      <tr><td>37</td><td>Connor Hellebuyck</td><td>Goaltender</td></tr>
+      <tr><td>—</td><td>Nico Daws</td><td>Goaltender</td></tr>
+    </table>
 
-        <p>
-          <input type="radio" id="noesen" name="player"
-                 value="Stefan Noesen">
-          <label for="noesen">Stefan Noesen</label>
-        </p>
+    <p>
+      <i>Roster information updated November 29, 2026.
+      A dash means a jersey number was not listed in the roster source.</i>
+    </p>
+  </section>
 
-        <h3>Favorite Part of Hockey:</h3>
+  <section>
+    <h2>Fan Form</h2>
 
-        <p>
-          <input type="checkbox" id="goals"
-                 name="part" value="goals" checked>
-          <label for="goals">Goals</label>
+    <form action="fanzone.html" method="get">
 
-          <input type="checkbox" id="saves"
-                 name="part" value="saves">
-          <label for="saves">Saves</label>
+      <fieldset>
+        <legend>Your Information</legend>
 
-          <input type="checkbox" id="hits"
-                 name="part" value="hits">
-          <label for="hits">Big Hits</label>
-
-        </p>
-
-        <h3>Favorite Team:</h3>
-
-        <select name="team">
-          <option value="devils" selected>
-            New Jersey Devils
-          </option>
-
-          <option value="other">
-            Other Team
-          </option>
-        </select>
-
-        <h3>Comments:</h3>
-
-        <textarea name="comments" cols="30" rows="5">Enter comments...</textarea>
+        <label for="fanname">Name:</label><br>
+        <input type="text" id="fanname"
+               name="fanname" maxlength="30">
 
         <br>
 
-        <input type="submit" value="Submit">
+        <label for="fanemail">Email:</label><br>
+        <input type="email" id="fanemail" name="fanemail">
+      </fieldset>
 
-      </form>
-    </section>
+      <h3>Who Is Your Favorite Devils Player?</h3>
 
-    <p><a href="mailto:fan@example.org">Email Me</a></p>
+      <select name="player" id="player">
 
-  </main>
+        <option value="Nico Hischier">Nico Hischier</option>
+        <option value="Jack Hughes">Jack Hughes</option>
+        <option value="Jesper Bratt">Jesper Bratt</option>
+        <option value="Timo Meier">Timo Meier</option>
+        <option value="Dawson Mercer">Dawson Mercer</option>
+        <option value="Luke Hughes">Luke Hughes</option>
+        <option value="Dougie Hamilton">Dougie Hamilton</option>
+        <option value="Brett Pesce">Brett Pesce</option>
+        <option value="Stefan Noesen">Stefan Noesen</option>
+        <option value="Cody Glass">Cody Glass</option>
+        <option value="Connor Brown">Connor Brown</option>
+        <option value="Evan Rodrigues">Evan Rodrigues</option>
+        <option value="Lenni Hameenaho">Lenni Hameenaho</option>
+        <option value="Anthony Mantha">Anthony Mantha</option>
+        <option value="Jesper Boqvist">Jesper Boqvist</option>
+        <option value="Luke Evangelista">Luke Evangelista</option>
+        <option value="Arseny Gritsyuk">Arseny Gritsyuk</option>
+        <option value="Amadeus Lombardi">Amadeus Lombardi</option>
+        <option value="Brenden Dillon">Brenden Dillon</option>
+        <option value="Johnathan Kovacevic">Johnathan Kovacevic</option>
+        <option value="Declan Chisholm">Declan Chisholm</option>
+        <option value="Anton Silaev">Anton Silaev</option>
+        <option value="Jonas Siegenthaler">Jonas Siegenthaler</option>
+        <option value="Vladislav Kolyachonok">Vladislav Kolyachonok</option>
+        <option value="Jake Allen">Jake Allen</option>
+        <option value="Connor Hellebuyck">Connor Hellebuyck</option>
+        <option value="Nico Daws">Nico Daws</option>
 
-  <footer>
-    <p>&copy; 2026</p>
-  </footer>
+      </select>
+
+      <h3>What Is Your Favorite Part of Hockey?</h3>
+
+      <input type="checkbox" id="goals" name="part" value="Goals">
+      <label for="goals">Goals</label><br>
+
+      <input type="checkbox" id="saves" name="part" value="Saves">
+      <label for="saves">Big Saves</label><br>
+
+      <input type="checkbox" id="hits" name="part" value="Hits">
+      <label for="hits">Big Hits</label><br>
+
+      <input type="checkbox" id="games" name="part" value="Games">
+      <label for="games">Game Day Atmosphere</label>
+
+      <h3>Favorite Team</h3>
+
+      <select name="team">
+        <option value="Devils">New Jersey Devils</option>
+        <option value="Other">Other Team</option>
+      </select>
+
+      <h3>Comments</h3>
+
+      <textarea name="comments" rows="5" cols="35"
+        placeholder="Tell us what you love about the Devils!"></textarea>
+
+      <br><br>
+
+      <input type="submit" value="Submit">
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <p>New Jersey Devils Fan Zone | Go Devils!</p>
+  <p>&copy; 2026</p>
+</footer>
 
 </body>
 </html>
